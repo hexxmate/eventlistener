@@ -58,7 +58,7 @@ target.src = "https://test.target.com/search?q=yavolo"
 ```
 
 If you see the target domain and not repl.it in the alert prompt, its bounty time. Just paste your `repl.it` link in your Hackerone report.
-
+also check critical thinking on it 'https://blog.criticalthinkingpodcast.io/p/useful-gadgets-when-bug-bounty-hunting'
 
 
 <h1>Practice</h1>
